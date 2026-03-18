@@ -1,0 +1,144 @@
+.comments-page {
+  max-width: 400px;
+  margin: 30px auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #262626;
+}
+
+.comments-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border-bottom: 1px solid #eee;
+  padding: 18px 20px 10px 20px;
+}
+
+.comments-header h2 {
+  font-weight: 600;
+  color: #262626;
+  font-size: 22px;
+  margin: 0;
+}
+
+.back-btn {
+  color: #787878;
+  text-decoration: none;
+  font-size: 17px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: #fafafa;
+  transition: background 0.2s;
+}
+
+.back-btn:hover {
+  background: #f0f0f0;
+}
+
+.comments-content {
+  padding: 10px 20px 0 20px;
+}
+
+.comments-loading,
+.comments-empty {
+  color: #999;
+  text-align: center;
+  font-style: italic;
+  margin: 30px 0;
+}
+
+.comments-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.comment-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #f4f4f4;
+  padding-bottom: 16px;
+}
+
+.comment-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #e0e0e0 url('https://upload.wikimedia.org/wikipedia/commons/9/99/Sample_User_Icon.png') center/cover no-repeat;
+  margin-right: 15px;
+  flex-shrink: 0;
+}
+
+.comment-main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.comment-username {
+  font-weight: 600;
+  color: #262626;
+  font-size: 1rem;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.comment-username:hover {
+  color: #3897f0;
+}
+
+.comment-text {
+  color: #242424;
+  font-size: 1rem;
+  margin: 3px 0 0 0;
+}
+
+.comment-date {
+  color: #8e8e8e;
+  font-size: 0.78rem;
+  margin-top: 4px;
+}
+
+.comment-input-bar {
+  display: flex;
+  align-items: center;
+  padding: 16px 0 16px 0;
+  border-top: 1px solid #eee;
+  margin-top: 16px;
+}
+
+.comment-input {
+  flex: 1;
+  border: none;
+  background: #f8f8f8;
+  border-radius: 22px;
+  padding: 11px 18px;
+  font-size: 1rem;
+  margin-right: 12px;
+  outline: none;
+}
+
+.comment-send-btn {
+  background: #3897f0;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 9px 16px;
+  font-weight: 550;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+
+.comment-send-btn:disabled {
+  background: #b2dffc;
+  cursor: not-allowed;
+}
+
+.comment-send-btn:not(:disabled):hover {
+  background: #2385d9;
+}
